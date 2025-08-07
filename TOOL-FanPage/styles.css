@@ -1,0 +1,52 @@
+body {
+    color:#efeaea;
+    text-align:center;
+    margin:0;
+    font-family: "Geostar", serif;
+    
+}
+
+.geostar-regular {
+  font-family: "Geostar", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+ .hero {
+    background-image:url("./Constants/img/tool.gif");
+    background-size: cover;
+      padding: 10px 0 300px 0;
+
+} 
+
+#title {
+    width:400px;
+    margin:40px auto;
+    text-shadow:0 0 5px black;
+}
+
+#logo-img {
+    width:100px;
+}
+
+.btn {
+    background:#5a3e80;
+    color:#efeaea;
+    padding:8px 30px;
+    border:none;
+    border-radius:24px;
+    font-family: "Geostar", serif;
+    font-size:18px;
+    font-weight:700px;
+    margin-top:20px;
+}
+
+.underline {
+    border-bottom:4px solid black;
+}
+
+p {
+    color:#5a3e80;
+    font-size:28px;
+}
